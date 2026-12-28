@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="620" viewBox="0 0 1200 620" role="img" aria-label="How Blood services work: a function declares needs std.sys.Fs in its signature; in production provide supplies the real file system, in a test provide supplies an in-memory file system, and the compiler resolves the service call at compile time.">
+<rect width="1200" height="620" fill="#FAFAF9"/>
+<text x="60" y="66" font-family="Geist, Inter, sans-serif" font-size="33" font-weight="600" fill="#0A0A0A">The signature says what the function touches</text>
+<text x="60" y="102" font-family="Geist, Inter, sans-serif" font-size="19" fill="#525252">Blood: services are declared with needs, supplied with provide.</text>
+<g font-family="Geist, Inter, sans-serif">
+<rect x="60" y="150" width="480" height="110" rx="12" fill="#0A0A0A"/>
+<text x="88" y="196" font-size="21" font-weight="600" fill="#FAFAF9">fn page_size() -&gt; u64</text>
+<text x="88" y="232" font-size="21" fill="#A3E635">needs { std.sys.Fs }</text>
+
+<path d="M540 185 H660 V205" fill="none" stroke="#0A0A0A" stroke-width="3"/>
+<path d="M540 225 H660 V375" fill="none" stroke="#0A0A0A" stroke-width="3"/>
+<polygon points="660,205 644,196 644,214" fill="#0A0A0A"/>
+<polygon points="660,375 644,366 644,384" fill="#0A0A0A"/>
+
+<rect x="680" y="150" width="460" height="110" rx="12" fill="#FFFFFF" stroke="#0A0A0A" stroke-width="2"/>
+<text x="708" y="192" font-size="19" font-weight="600" fill="#0A0A0A">IN PRODUCTION</text>
+<text x="708" y="228" font-size="20" fill="#525252">provide { real file system }</text>
+
+<rect x="680" y="320" width="460" height="110" rx="12" fill="#A3E635"/>
+<text x="708" y="362" font-size="19" font-weight="600" fill="#0A0A0A">IN A TEST</text>
+<text x="708" y="398" font-size="20" fill="#0A0A0A">provide { std.sys.MemFs }</text>
+<text x="708" y="472" font-size="18" fill="#525252">No disk touched. No mock library.</text>
+</g>
+<line x1="60" y1="512" x2="1140" y2="512" stroke="#0A0A0A" stroke-width="2"/>
+<text x="60" y="548" font-family="Geist, Inter, sans-serif" font-size="18" fill="#0A0A0A">The compiler resolves service calls at compile time, not through a runtime container.</text>
+<text x="60" y="578" font-family="Geist, Inter, sans-serif" font-size="16" fill="#525252">Source: anomalyco/blood README example, checked 28 December 2026. Blood is early pre-alpha.</text>
+</svg>

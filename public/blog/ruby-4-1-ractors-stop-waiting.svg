@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="620" viewBox="0 0 1200 620" role="img" aria-label="Ruby JSON parsing benchmark with 16 workers, seconds, lower is better: Ruby 4.0 Ractors 8.27 seconds, Ruby 4.1 Ractors 0.96 seconds, Ruby 4.1 forked processes 1.26 seconds.">
+<rect width="1200" height="620" fill="#FAFAF9"/>
+<text x="60" y="66" font-family="Geist, Inter, sans-serif" font-size="33" font-weight="600" fill="#0A0A0A">Sixteen workers, one shared pause removed</text>
+<text x="60" y="102" font-family="Geist, Inter, sans-serif" font-size="19" fill="#525252">JSON parsing benchmark, 16 workers. Seconds, lower is better.</text>
+<text x="60" y="130" font-family="Geist, Inter, sans-serif" font-size="19" fill="#525252">Ruby 4.1 collects garbage per Ractor instead of stopping every worker.</text>
+<g font-family="Geist, Inter, sans-serif">
+<text x="60" y="218" font-size="20" font-weight="600" fill="#0A0A0A">Ruby 4.0 Ractors</text>
+<rect x="330" y="192" width="620" height="42" fill="#0A0A0A"/>
+<text x="966" y="221" font-size="21" font-weight="600" fill="#0A0A0A">8.27s</text>
+
+<text x="60" y="318" font-size="20" font-weight="600" fill="#0A0A0A">Ruby 4.1 Ractors</text>
+<rect x="330" y="292" width="72" height="42" fill="#0A0A0A"/>
+<rect x="330" y="292" width="72" height="10" fill="#A3E635"/>
+<text x="418" y="321" font-size="21" font-weight="600" fill="#0A0A0A">0.96s</text>
+
+<text x="60" y="418" font-size="20" font-weight="600" fill="#0A0A0A">Ruby 4.1 fork</text>
+<rect x="330" y="392" width="94" height="42" fill="#525252"/>
+<text x="440" y="421" font-size="21" font-weight="600" fill="#0A0A0A">1.26s</text>
+</g>
+<line x1="60" y1="488" x2="1140" y2="488" stroke="#0A0A0A" stroke-width="2"/>
+<text x="60" y="524" font-family="Geist, Inter, sans-serif" font-size="18" fill="#0A0A0A">8.6x faster at 16 workers. Ractors still experimental in Ruby 4.1.</text>
+<text x="60" y="554" font-family="Geist, Inter, sans-serif" font-size="16" fill="#525252">Source: Ruby 4.1.0 release announcement, 25 December 2026. x86_64 Linux, 16 logical CPUs, median of 5 runs.</text>
+</svg>
