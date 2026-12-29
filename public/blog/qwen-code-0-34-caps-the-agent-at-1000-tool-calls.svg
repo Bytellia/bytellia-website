@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="620" viewBox="0 0 1200 620" role="img" aria-label="Qwen Code 0.34 controls around an agent session: a turn capped at 1,000 tool calls by default, lost MCP servers reconnecting automatically, and changes leaving through a Managed Git engine with snapshot-bound patch export for verified READY worktrees.">
+<rect width="1200" height="620" fill="#FAFAF9"/>
+<text x="60" y="66" font-family="Geist, Inter, sans-serif" font-size="33" font-weight="600" fill="#0A0A0A">The agent runs. The harness keeps the receipts.</text>
+<text x="60" y="102" font-family="Geist, Inter, sans-serif" font-size="19" fill="#525252">Qwen Code v0.34.0: controls around the session, not a smarter model.</text>
+<g font-family="Geist, Inter, sans-serif">
+<rect x="60" y="150" width="320" height="240" rx="12" fill="#0A0A0A"/>
+<text x="88" y="200" font-size="19" font-weight="600" fill="#A3E635">ONE TURN</text>
+<text x="88" y="258" font-size="44" font-weight="600" fill="#FAFAF9">1,000</text>
+<text x="88" y="296" font-size="20" fill="#FAFAF9">tool calls, max,</text>
+<text x="88" y="326" font-size="20" fill="#FAFAF9">by default</text>
+<text x="88" y="362" font-size="17" fill="#A3A3A3">A loop stops. A person looks.</text>
+
+<rect x="420" y="150" width="320" height="240" rx="12" fill="#FFFFFF" stroke="#0A0A0A" stroke-width="2"/>
+<text x="448" y="200" font-size="19" font-weight="600" fill="#0A0A0A">MCP SERVER LOST</text>
+<text x="448" y="252" font-size="21" fill="#0A0A0A">Auto-reconnect in</text>
+<text x="448" y="282" font-size="21" fill="#0A0A0A">qwen serve + ACP</text>
+<text x="448" y="330" font-size="18" fill="#525252">Tools restored.</text>
+<text x="448" y="358" font-size="18" fill="#525252">Subscriptions resumed.</text>
+
+<rect x="780" y="150" width="360" height="240" rx="12" fill="#A3E635"/>
+<text x="808" y="200" font-size="19" font-weight="600" fill="#0A0A0A">MANAGED GIT ENGINE</text>
+<text x="808" y="252" font-size="21" fill="#0A0A0A">Preview, stage, commit</text>
+<text x="808" y="282" font-size="21" fill="#0A0A0A">reviewed changes</text>
+<text x="808" y="330" font-size="18" fill="#0A0A0A">Snapshot-bound patch export</text>
+<text x="808" y="358" font-size="18" fill="#0A0A0A">for verified READY worktrees</text>
+</g>
+<line x1="60" y1="452" x2="1140" y2="452" stroke="#0A0A0A" stroke-width="2"/>
+<text x="60" y="492" font-family="Geist, Inter, sans-serif" font-size="18" fill="#0A0A0A">Plus session rewind, goal control and background fork subagents in the ACP server.</text>
+<text x="60" y="526" font-family="Geist, Inter, sans-serif" font-size="16" fill="#525252">Source: QwenLM/qwen-code v0.34.0 release notes, checked 29 December 2026. No known breaking changes.</text>
+</svg>
