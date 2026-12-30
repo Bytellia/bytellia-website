@@ -52,6 +52,21 @@ const schema = {
         creator: { "@id": `${SITE_URL}/#organization` },
       },
     },
+    {
+      "@type": "ListItem",
+      position: 3,
+      item: {
+        "@type": "WebApplication",
+        name: "EventInvite",
+        url: "https://eventinvite.bytellia.com/",
+        applicationCategory: "DesignApplication",
+        operatingSystem: "Any",
+        description:
+          "Animated and 3D digital invitations personalised by Bytellia and shared with one link. Packages from $25.",
+        offers: { "@type": "Offer", price: "25", priceCurrency: "USD" },
+        creator: { "@id": `${SITE_URL}/#organization` },
+      },
+    },
   ],
 };
 ---
@@ -59,7 +74,7 @@ const schema = {
   title="Bytellia | Web, Mobile & AI Software Studio in Pakistan"
   ogImage="/og/home.png"
   ogImageAlt="Bytellia: Byte by byte, building big. Websites, apps, and AI products from Pakistan."
-  description="Bytellia is a small software company in Pakistan building web, mobile, and AI products: QuickCards, Bytpaper, and fixed-quote client software."
+  description="Bytellia is a small software company in Pakistan building web, mobile, and AI products: QuickCards, Bytpaper, EventInvite digital invitations, and fixed-quote client software."
   schema={schema}
 >
 <section class="hero">
@@ -87,7 +102,7 @@ const schema = {
     <div>
       <p class="eyebrow">Byte by byte, building big.</p>
       <h1>Websites, apps &amp;<br><span class="hl">focused products.</span></h1>
-      <p class="lead">Bytellia is a small software studio in Pakistan. We build our own live web tools (QuickCards and Bytpaper) and take on scoped websites, web apps, mobile apps, and practical AI work for clients.</p>
+      <p class="lead">Bytellia is a small software studio in Pakistan. We build our own live products (QuickCards, Bytpaper, and EventInvite) and take on scoped websites, web apps, mobile apps, and practical AI work for clients.</p>
       <div class="hero-cta">
         <a class="btn" href={contactHref({ call: true })}>Book a free 45-min call</a>
         <a class="btn ghost" href="/services/">See services &amp; prices</a>
@@ -102,7 +117,7 @@ const schema = {
     <aside class="hero-panel" aria-label="Bytellia product index">
       <div class="hero-panel-head">
         <p class="hero-panel-title">Shipped by Bytellia</p>
-        <span class="meta">3 products</span>
+        <span class="meta">4 products</span>
       </div>
       <ul class="hero-panel-list">
         <li class="hero-panel-item">
@@ -124,6 +139,15 @@ const schema = {
           </a>
         </li>
         <li class="hero-panel-item">
+          <a class="hero-panel-link" href="https://eventinvite.bytellia.com" rel="noopener" target="_blank">
+            <div class="hero-panel-row">
+              <span class="hero-panel-name">EventInvite</span>
+              <span class="status">Live</span>
+            </div>
+            <p class="hero-panel-desc">Animated and 3D digital invitations, personalised and shared with one link. From $25.</p>
+          </a>
+        </li>
+        <li class="hero-panel-item">
           <a class="hero-panel-link" href="/products/#medicore">
             <div class="hero-panel-row">
               <span class="hero-panel-name">MediCore</span>
@@ -134,7 +158,7 @@ const schema = {
         </li>
       </ul>
       <div class="hero-panel-foot">
-        <span class="muted">All live tools are free to open.</span>
+        <span class="muted">Free tools; invitations from $25.</span>
         <a class="card-link" href="/products/">All products</a>
       </div>
     </aside>
@@ -147,7 +171,7 @@ const schema = {
       <div class="section-head">
         <p class="eyebrow">Live products</p>
         <h2>Working software, not a slide deck</h2>
-        <p>Two free tools are live and maintained today; a third is an active specification-first engineering build. Every status is stated plainly.</p>
+        <p>Three products are live today — two free tools and personalised digital invitations from $25; a fourth is an active specification-first engineering build. Every status is stated plainly.</p>
       </div>
       <a class="card-link" href="/products/">Read full product notes</a>
     </div>
@@ -202,7 +226,23 @@ const schema = {
         </div>
       </article>
 
-      <article class="card" id="medicore">
+      <article class="card" id="eventinvite">
+        <div>
+          <span class="status">Live now</span>
+          <h3 style="margin-top:16px">EventInvite</h3>
+          <p>Animated and 3D digital invitations for weddings, birthdays, baby showers, graduations, and corporate events — personalised with your names, date, and venue, then shared through one link.</p>
+          <ul class="ticks">
+            <li><strong>Packages from $25:</strong> Basic $25, Standard $45, Premium $75</li>
+            <li><strong>Music, photo gallery, and venue map</strong> on higher packages</li>
+            <li><strong>Order on WhatsApp,</strong> receive one shareable link</li>
+          </ul>
+        </div>
+        <div class="card-foot">
+          <a class="card-link" href="https://eventinvite.bytellia.com" rel="noopener" target="_blank">Open eventinvite.bytellia.com</a>
+        </div>
+      </article>
+
+      <article class="card" id="medicore" style="grid-column:1/-1">
         <div>
           <span class="status-wip">In development</span>
           <h3 style="margin-top:16px">MediCore</h3>
