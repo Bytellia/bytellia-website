@@ -525,3 +525,49 @@ a.page-link:hover{border-color:var(--text)}
   .hero-panel{padding:4px 20px 16px}
   .section-head-row>.card-link,.section-head-row>.btn{margin-bottom:36px}
 }
+
+/* Navbar + hero fix (2026-12-30): nav-panel markup shipped without styles,
+   so CTA wrapped under links. One nowrap row desktop, hamburger <=960px
+   (matches BaseLayout resize handler), blurred blocks behind hero text. */
+.nav{flex-wrap:nowrap;gap:20px}
+.brand{flex:none;white-space:nowrap;min-height:44px}
+.nav-panel{display:flex;align-items:center;gap:14px;margin-left:auto;flex-wrap:nowrap;min-width:0}
+.nav-links{flex-wrap:nowrap;margin-left:0;gap:2px}
+.nav-links a:not(.btn){white-space:nowrap;min-height:44px;display:inline-flex;align-items:center;padding:8px 11px}
+.nav-cta{flex:none;white-space:nowrap;min-height:44px}
+.icon-btn{width:44px;height:44px}
+.menu-btn{display:none;width:auto;padding:0 14px;gap:8px;font:inherit;font-weight:600;font-size:.92rem}
+.menu-btn .icon-close{display:none}
+.menu-btn[aria-expanded="true"] .icon-open{display:none}
+.menu-btn[aria-expanded="true"] .icon-close{display:block}
+@media (max-width:1100px){
+  .nav{gap:12px}
+  .nav-panel{gap:8px}
+  .nav-links a:not(.btn){padding:8px 8px;font-size:.94rem}
+  .nav-cta{padding:8px 14px}
+}
+@media (max-width:960px){
+  .nav{flex-wrap:wrap;gap:10px;padding:10px 0;min-height:64px}
+  .menu-btn{display:inline-flex;margin-left:auto}
+  .nav-panel{display:none;order:4;width:100%;flex-direction:column;align-items:stretch;gap:4px;margin:0;padding:8px 0 14px;border-top:1px solid var(--border)}
+  .nav-panel.open{display:flex}
+  .nav-links{flex-direction:column;align-items:stretch;width:100%}
+  .nav-links a:not(.btn){padding:12px;min-height:48px}
+  .nav-cta{justify-content:center;margin-top:8px;min-height:48px}
+}
+/* Hero left: blurred byte-blocks + soft signal glow behind text; sharp
+   near blocks masked to the right so copy stays readable. */
+.hero-bg::before{content:"";position:absolute;inset:0;
+  background:radial-gradient(560px 380px at 16% 32%,color-mix(in srgb,var(--signal) 16%,transparent),transparent 68%),
+             radial-gradient(420px 320px at 38% 78%,color-mix(in srgb,var(--signal) 9%,transparent),transparent 70%)}
+.hero-bg-far{opacity:.9;filter:blur(3.5px)}
+.hero-bg-near{opacity:.85;filter:blur(.6px);
+  -webkit-mask-image:linear-gradient(90deg,transparent 0%,rgb(0 0 0/.25) 42%,#000 62%);
+  mask-image:linear-gradient(90deg,transparent 0%,rgb(0 0 0/.25) 42%,#000 62%)}
+.hero-bg::after{background:linear-gradient(90deg,color-mix(in srgb,var(--bg) 62%,transparent) 0%,color-mix(in srgb,var(--bg) 28%,transparent) 46%,transparent 72%),
+             linear-gradient(0deg,var(--bg),transparent 30%)}
+@media (max-width:900px){
+  .hero-bg-near{opacity:.5;-webkit-mask-image:linear-gradient(0deg,transparent 0%,#000 55%);mask-image:linear-gradient(0deg,transparent 0%,#000 55%)}
+  .hero-bg::after{background:linear-gradient(0deg,var(--bg) 2%,color-mix(in srgb,var(--bg) 35%,transparent) 55%,transparent 85%)}
+  .hero-bg::before{background:radial-gradient(420px 300px at 20% 18%,color-mix(in srgb,var(--signal) 15%,transparent),transparent 68%)}
+}
