@@ -1,0 +1,33 @@
+---
+import { getCollection } from "astro:content";
+import BlogList from "../../components/BlogList.astro";
+import { BLOG_PAGE_SIZE } from "../../data/blog";
+
+export async function getStaticPaths() {
+  const posts = (await getCollection("blog", ({ data }) => !data.draft)).sort(
+    (a, b) => b.data.pubDate.valueOf() - a.data.pubDate.valueOf(),
+  );
+  const totalPages = Math.ceil(posts.length / BLOG_PAGE_SIZE);
+  // Page 1 lives at /blog/ (index.astro); generate 2..N here.
+  return Array.from({ length: Math.max(0, totalPages - 1) }, (_, i) => {
+    const page = i + 2;
+    return {
+      params: { page: String(page) },
+      props: {
+        posts: posts.slice((page - 1) * BLOG_PAGE_SIZE, page * BLOG_PAGE_SIZE),
+        currentPage: page,
+        totalPages,
+        totalPosts: posts.length,
+      },
+    };
+  });
+}
+const { posts, currentPage, totalPages, totalPosts } = Astro.props;
+---
+<BlogList
+  posts={posts}
+  currentPage={currentPage}
+  totalPages={totalPages}
+  totalPosts={totalPosts}
+  pageSize={BLOG_PAGE_SIZE}
+/>
