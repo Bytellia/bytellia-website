@@ -1,1 +1,1 @@
-export const BLOG_PAGE_SIZE = 10;
+export const BLOG_PAGE_SIZE = 4;
