@@ -24,6 +24,8 @@ interface Props {
   schema?: Record<string, unknown>;
   ogImage?: string;
   ogImageAlt?: string;
+  prevUrl?: string;
+  nextUrl?: string;
 }
 
 const {
@@ -41,6 +43,8 @@ const {
   schema,
   ogImage: ogImagePath = "/og-image.png",
   ogImageAlt,
+  prevUrl,
+  nextUrl,
 } = Astro.props;
 
 const canonical = new URL(Astro.url.pathname, Astro.site);
@@ -179,6 +183,8 @@ const robotsContent = noindex
     <title>{title}</title>
     <meta name="description" content={description} />
     <link rel="canonical" href={canonical} />
+    {prevUrl && <link rel="prev" href={new URL(prevUrl, Astro.site)} />}
+    {nextUrl && <link rel="next" href={new URL(nextUrl, Astro.site)} />}
     <meta name="robots" content={robotsContent} />
     <meta property="og:locale" content="en_US" />
     <meta property="og:type" content={ogType} />

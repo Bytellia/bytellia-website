@@ -1,0 +1,107 @@
+---
+import BaseLayout from "../layouts/BaseLayout.astro";
+import { SITE_URL } from "../data/site";
+
+interface Props {
+  posts: any[];
+  currentPage: number;
+  totalPages: number;
+  totalPosts: number;
+  pageSize: number;
+}
+const { posts, currentPage, totalPages, totalPosts, pageSize } = Astro.props;
+const pageUrl = (n: number) => (n === 1 ? "/blog/" : `/blog/${n}/`);
+const start = (currentPage - 1) * pageSize + 1;
+const end = start + posts.length - 1;
+// Windowed page numbers: 1 … n-1 n n+1 … last
+const nums: (number | "…")[] = [];
+for (let n = 1; n <= totalPages; n++) {
+  if (n === 1 || n === totalPages || Math.abs(n - currentPage) <= 1) nums.push(n);
+  else if (nums[nums.length - 1] !== "…") nums.push("…");
+}
+const readMins = (body?: string) =>
+  Math.max(1, Math.round((body ?? "").trim().split(/\s+/).filter(Boolean).length / 220));
+const fmt = (d: Date) =>
+  d.toLocaleDateString("en-GB", { day: "numeric", month: "long", year: "numeric", timeZone: "Asia/Karachi" });
+const title =
+  currentPage === 1
+    ? "Blog: AI, Security & Software Engineering Notes | Bytellia"
+    : `Blog page ${currentPage}: AI, Security & Software Notes | Bytellia`;
+const schema = {
+  "@context": "https://schema.org",
+  "@type": "Blog",
+  name: "Bytellia Blog",
+  url: `${SITE_URL}${pageUrl(currentPage)}`,
+  description:
+    "Notes on AI reliability, compilers, software security, design, and building small tools from Bytellia in Pakistan.",
+  publisher: { "@id": `${SITE_URL}/#organization` },
+  blogPost: posts.map((post: any) => ({
+    "@type": "BlogPosting",
+    headline: post.data.title,
+    url: `${SITE_URL}/blog/${post.id}/`,
+    datePublished: post.data.pubDate.toISOString(),
+  })),
+};
+---
+<BaseLayout
+  title={title}
+  description="Engineering notes from Bytellia in Pakistan: AI verification, TypeScript compilers, software supply-chain security, and lessons from building tools."
+  ogImage="/og/blog.png"
+  ogImageAlt="Bytellia blog: engineering notes on AI, security, and building software."
+  breadcrumbs={[{ name: "Home", href: "/" }, { name: "Blog" }]}
+  schema={schema}
+  prevUrl={currentPage > 1 ? pageUrl(currentPage - 1) : undefined}
+  nextUrl={currentPage < totalPages ? pageUrl(currentPage + 1) : undefined}
+>
+<section class="page-hero">
+  <div class="wrap">
+    <nav class="breadcrumb" aria-label="Breadcrumb">
+      <a href="/">Home</a><span aria-hidden="true">/</span><span aria-current="page">Blog</span>
+    </nav>
+    <p class="eyebrow">Blog</p>
+    <h1>Notes from a small team</h1>
+    <p class="lead">Building software from Pakistan: what we ship, what breaks in AI and security pipelines, and what we learn along the way. Subscribe via <a class="inline-link" href="/rss.xml">RSS</a>.</p>
+  </div>
+</section>
+<section class="tight">
+  <div class="wrap">
+    <p class="filter-status">Showing posts {start}–{end} of {totalPosts}{totalPages > 1 && ` · Page ${currentPage} of ${totalPages}`}</p>
+    <div class="grid grid-2" id="blog-grid">
+      {posts.map((post: any) => (
+        <article class="card blog-card">
+          <div>
+            <div class="post-meta-bar" style="margin-bottom:0">
+              <time datetime={post.data.pubDate.toISOString()}>{fmt(post.data.pubDate).toUpperCase()}</time>
+              <span>{readMins(post.body)} min read</span>
+            </div>
+            <h2><a href={`/blog/${post.id}/`}>{post.data.title}</a></h2>
+            <p>{post.data.description}</p>
+            {post.data.tags.length > 0 && (
+              <div class="pill-row">{post.data.tags.slice(0, 4).map((tag: string) => <span class="pill">#{tag}</span>)}</div>
+            )}
+          </div>
+          <div class="card-foot"><a class="card-link" href={`/blog/${post.id}/`}>Read post</a></div>
+        </article>
+      ))}
+    </div>
+    {totalPages > 1 && (
+      <nav class="pagination" aria-label="Blog pages">
+        {currentPage > 1
+          ? <a class="page-link" href={pageUrl(currentPage - 1)} rel="prev">← Newer</a>
+          : <span class="page-link is-disabled" aria-disabled="true">← Newer</span>}
+        <ol class="page-numbers">
+          {nums.map((n) =>
+            n === "…" ? <li class="page-ellipsis" aria-hidden="true">…</li>
+            : n === currentPage
+              ? <li><span class="page-link is-current" aria-current="page">{n}</span></li>
+              : <li><a class="page-link" href={pageUrl(n)} aria-label={`Page ${n}`}>{n}</a></li>
+          )}
+        </ol>
+        {currentPage < totalPages
+          ? <a class="page-link" href={pageUrl(currentPage + 1)} rel="next">Older →</a>
+          : <span class="page-link is-disabled" aria-disabled="true">Older →</span>}
+      </nav>
+    )}
+  </div>
+</section>
+</BaseLayout>
