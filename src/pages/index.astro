@@ -63,6 +63,26 @@ const schema = {
   schema={schema}
 >
 <section class="hero">
+  <div class="hero-bg" aria-hidden="true">
+    <svg class="hero-bg-layer hero-bg-far" viewBox="0 0 1200 700" preserveAspectRatio="xMidYMid slice" focusable="false">
+      <defs>
+        <pattern id="byte-grid" width="112" height="112" patternUnits="userSpaceOnUse">
+          <rect x="10" y="10" width="30" height="30" rx="5" fill="none" stroke="currentColor" stroke-width="1.5" />
+          <rect x="66" y="66" width="16" height="16" rx="3" fill="currentColor" opacity="0.55" />
+        </pattern>
+      </defs>
+      <rect width="1200" height="700" fill="url(#byte-grid)" />
+    </svg>
+    <svg class="hero-bg-layer hero-bg-near" viewBox="0 0 1200 700" preserveAspectRatio="xMidYMid slice" focusable="false">
+      <g fill="none" stroke="currentColor" stroke-width="2">
+        <rect x="880" y="70" width="150" height="150" rx="18" />
+        <rect x="1010" y="250" width="86" height="86" rx="12" />
+        <rect x="760" y="430" width="64" height="64" rx="10" />
+      </g>
+      <rect class="hero-bg-signal" x="1046" y="86" width="54" height="54" rx="10" />
+      <rect class="hero-bg-signal hero-bg-signal-soft" x="790" y="462" width="26" height="26" rx="6" />
+    </svg>
+  </div>
   <div class="wrap hero-grid">
     <div>
       <p class="eyebrow">Byte by byte, building big.</p>
