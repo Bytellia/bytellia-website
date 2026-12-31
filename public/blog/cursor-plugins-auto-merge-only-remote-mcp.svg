@@ -1,0 +1,45 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="640" viewBox="0 0 1200 640" role="img" aria-label="Auto-merge gate for new third-party Cursor plugins: diff check, validation workflow, and review bot must all pass, otherwise a human reviews.">
+<rect width="1200" height="640" fill="#FAFAF9"/>
+<text x="60" y="64" font-family="Geist, Inter, sans-serif" font-size="33" font-weight="600" fill="#0A0A0A">Auto-merge only when the plugin runs nothing locally</text>
+<text x="60" y="100" font-family="Geist, Inter, sans-serif" font-size="19" fill="#525252">cursor/plugins: 607 listed plugins, 574 of them integrations. New third-party submissions:</text>
+<g font-family="Geist, Inter, sans-serif">
+<rect x="60" y="140" width="300" height="300" rx="12" fill="#FFFFFF" stroke="#0A0A0A" stroke-width="2"/>
+<text x="84" y="182" font-size="20" font-weight="600" fill="#0A0A0A">1. Diff check</text>
+<text x="84" y="220" font-size="17" fill="#0A0A0A">One new third_party/ folder,</text>
+<text x="84" y="246" font-size="17" fill="#0A0A0A">one marketplace entry,</text>
+<text x="84" y="272" font-size="17" fill="#0A0A0A">one README row. Nothing</text>
+<text x="84" y="298" font-size="17" fill="#0A0A0A">edited or removed.</text>
+<text x="84" y="338" font-size="17" fill="#0A0A0A">No skills, rules, hooks,</text>
+<text x="84" y="364" font-size="17" fill="#0A0A0A">commands or agents.</text>
+<text x="84" y="404" font-size="17" font-weight="600" fill="#0A0A0A">MCP = fixed https:// URL</text>
+<text x="84" y="430" font-size="17" fill="#525252">No local command, no</text>
+<text x="84" y="456" font-size="17" fill="#525252">executable files.</text>
+
+<rect x="420" y="140" width="300" height="300" rx="12" fill="#FFFFFF" stroke="#0A0A0A" stroke-width="2"/>
+<text x="444" y="182" font-size="20" font-weight="600" fill="#0A0A0A">2. Validate plugins</text>
+<text x="444" y="220" font-size="17" fill="#0A0A0A">JSON Schema checks on</text>
+<text x="444" y="246" font-size="17" fill="#0A0A0A">marketplace and manifest.</text>
+<text x="444" y="286" font-size="17" fill="#0A0A0A">Names must match.</text>
+<text x="444" y="326" font-size="17" fill="#0A0A0A">Versions must agree across</text>
+<text x="444" y="352" font-size="17" fill="#0A0A0A">Cursor, Claude and root</text>
+<text x="444" y="378" font-size="17" fill="#0A0A0A">plugin.json manifests.</text>
+
+<rect x="780" y="140" width="360" height="300" rx="12" fill="#A3E635" stroke="#0A0A0A" stroke-width="2"/>
+<text x="804" y="182" font-size="20" font-weight="600" fill="#0A0A0A">3. Review bot</text>
+<text x="804" y="220" font-size="17" fill="#0A0A0A">Connects to the MCP server,</text>
+<text x="804" y="246" font-size="17" fill="#0A0A0A">lists its tools, makes a</text>
+<text x="804" y="272" font-size="17" fill="#0A0A0A">read-only call, posts a green</text>
+<text x="804" y="298" font-size="17" fill="#0A0A0A">plugin-review/tests status</text>
+<text x="804" y="324" font-size="17" fill="#0A0A0A">bound to that exact commit.</text>
+<text x="804" y="364" font-size="17" font-weight="600" fill="#0A0A0A">All three pass: merge, no human.</text>
+<text x="804" y="404" font-size="17" fill="#0A0A0A">Anything else waits for a person.</text>
+</g>
+<g stroke="#0A0A0A" stroke-width="3" fill="none">
+<path d="M362 290 H414"/><path d="M402 278 L416 290 L402 302"/>
+<path d="M722 290 H774"/><path d="M762 278 L776 290 L762 302"/>
+</g>
+<line x1="60" y1="500" x2="1140" y2="500" stroke="#0A0A0A" stroke-width="2"/>
+<text x="60" y="540" font-family="Geist, Inter, sans-serif" font-size="17" fill="#0A0A0A">What the gate cannot see: what the remote server does next month, what it logs, or how its</text>
+<text x="60" y="566" font-family="Geist, Inter, sans-serif" font-size="17" fill="#0A0A0A">tool descriptions steer the agent at runtime.</text>
+<text x="60" y="606" font-family="Geist, Inter, sans-serif" font-size="16" fill="#525252">Source: cursor/plugins README, scripts/check-new-plugin-pr.mjs and scripts/validate-plugins.mjs, checked 31 December 2026.</text>
+</svg>
