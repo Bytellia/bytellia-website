@@ -1,0 +1,54 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="640" viewBox="0 0 1200 640" role="img" aria-label="Agent Sprite Forge pipeline: five skills route painting to an API key or signed-in CLI, one master still is approved, Python tools measure and QA the frames, then engine exports. QA does not prove anatomy, identity, motion quality or appeal.">
+<rect width="1200" height="640" fill="#FAFAF9"/>
+<text x="60" y="64" font-family="Geist, Inter, sans-serif" font-size="33" font-weight="600" fill="#0A0A0A">The model paints. Python measures.</text>
+<text x="60" y="100" font-family="Geist, Inter, sans-serif" font-size="19" fill="#525252">agent-sprite-forge: five skills, no image model of its own. 16,134 stars, checked 1 Jan 2027.</text>
+<g font-family="Geist, Inter, sans-serif">
+<rect x="60" y="140" width="240" height="300" rx="12" fill="#FFFFFF" stroke="#0A0A0A" stroke-width="2"/>
+<text x="84" y="182" font-size="20" font-weight="600" fill="#0A0A0A">1. Route</text>
+<text x="84" y="220" font-size="17" fill="#0A0A0A">generate2dmedia picks</text>
+<text x="84" y="246" font-size="17" fill="#0A0A0A">one route, in order:</text>
+<text x="84" y="282" font-size="17" fill="#0A0A0A">API key if configured,</text>
+<text x="84" y="308" font-size="17" fill="#0A0A0A">else signed-in Codex,</text>
+<text x="84" y="334" font-size="17" fill="#0A0A0A">Antigravity or Grok CLI.</text>
+<text x="84" y="374" font-size="17" font-weight="600" fill="#0A0A0A">Receipt every time:</text>
+<text x="84" y="400" font-size="17" fill="#525252">route, sha256, cost</text>
+<text x="84" y="426" font-size="17" fill="#525252">estimate, one JSON line.</text>
+
+<rect x="340" y="140" width="240" height="300" rx="12" fill="#A3E635" stroke="#0A0A0A" stroke-width="2"/>
+<text x="364" y="182" font-size="20" font-weight="600" fill="#0A0A0A">2. Approve</text>
+<text x="364" y="220" font-size="17" fill="#0A0A0A">One master still per</text>
+<text x="364" y="246" font-size="17" fill="#0A0A0A">character, approved by</text>
+<text x="364" y="272" font-size="17" fill="#0A0A0A">you before anything is</text>
+<text x="364" y="298" font-size="17" fill="#0A0A0A">built on it.</text>
+<text x="364" y="338" font-size="17" fill="#0A0A0A">Pixel art: reduced to a</text>
+<text x="364" y="364" font-size="17" fill="#0A0A0A">real 1x sprite on a fixed</text>
+<text x="364" y="390" font-size="17" fill="#0A0A0A">lattice; every pose read</text>
+<text x="364" y="416" font-size="17" fill="#0A0A0A">back on the same grid.</text>
+
+<rect x="620" y="140" width="240" height="300" rx="12" fill="#FFFFFF" stroke="#0A0A0A" stroke-width="2"/>
+<text x="644" y="182" font-size="20" font-weight="600" fill="#0A0A0A">3. Measure</text>
+<text x="644" y="220" font-size="17" fill="#0A0A0A">Python only: numpy,</text>
+<text x="644" y="246" font-size="17" fill="#0A0A0A">Pillow, scipy.</text>
+<text x="644" y="282" font-size="17" fill="#0A0A0A">Key, slice, register,</text>
+<text x="644" y="308" font-size="17" fill="#0A0A0A">palette-lock, gait and</text>
+<text x="644" y="334" font-size="17" fill="#0A0A0A">stride checks. Only the</text>
+<text x="644" y="360" font-size="17" fill="#0A0A0A">bad drawing is repainted.</text>
+<text x="644" y="400" font-size="17" font-weight="600" fill="#0A0A0A">Exit 4 = QA failed,</text>
+<text x="644" y="426" font-size="17" fill="#525252">kept for inspection.</text>
+
+<rect x="900" y="140" width="240" height="300" rx="12" fill="#FFFFFF" stroke="#0A0A0A" stroke-width="2"/>
+<text x="924" y="182" font-size="20" font-weight="600" fill="#0A0A0A">4. Export</text>
+<text x="924" y="220" font-size="17" fill="#0A0A0A">PNG frames and sheets</text>
+<text x="924" y="246" font-size="17" fill="#0A0A0A">with timing, Aseprite,</text>
+<text x="924" y="272" font-size="17" fill="#0A0A0A">Godot 4, Tiled, LDtk,</text>
+<text x="924" y="298" font-size="17" fill="#0A0A0A">WebM/MP4, one HTML</text>
+<text x="924" y="324" font-size="17" fill="#0A0A0A">file for playable pages.</text>
+<text x="924" y="364" font-size="17" font-weight="600" fill="#0A0A0A">New folder every run.</text>
+<text x="924" y="390" font-size="17" fill="#525252">Nothing is overwritten.</text>
+
+<rect x="60" y="476" width="1080" height="104" rx="12" fill="#0A0A0A"/>
+<text x="84" y="518" font-size="20" font-weight="600" fill="#FAFAF9">What QA does not prove (listed as notProven in every report)</text>
+<text x="84" y="552" font-size="17" fill="#A3A3A3">Anatomy, identity, motion quality, appeal. Hands and faces are yours to inspect. Engine exports: parse level only.</text>
+</g>
+<text x="60" y="620" font-family="Geist, Inter, sans-serif" font-size="15" fill="#525252">Source: agent-sprite-forge README, docs/tools.md, docs/known-limitations.md — checked 1 January 2027</text>
+</svg>
