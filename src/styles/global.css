@@ -490,7 +490,7 @@ a.page-link:hover{border-color:var(--text)}
 .service-row-price{font-weight:650;white-space:nowrap}
 .service-row-price a{color:var(--signal-text);text-decoration:none}
 .service-row-price a:hover{text-decoration:underline;text-underline-offset:3px}
-.team-strip{display:grid;grid-template-columns:repeat(4,1fr);gap:20px}
+.team-strip{display:grid;grid-template-columns:repeat(5,1fr);gap:16px}
 .team-compact{background:var(--bg);border:1px solid var(--border);border-radius:16px;padding:26px}
 .team-compact p:last-child{color:var(--muted);margin:0;font-size:.96rem}
 .blog-rows{border-top:1px solid var(--border)}
