@@ -68,7 +68,7 @@ const graph: Record<string, unknown>[] = [
     image: `${SITE_URL}/og-image.png`,
     email: CONTACT_EMAIL,
     description:
-      "Bytellia is a software company based in Pakistan, founded by a small team: Abdul Rasheed Talal (Co-founder & CEO), Ali Raza, Muhammad Imran, and Abdul Saboor. The team builds web, mobile, and AI products and provides software services to clients. Its live products are QuickCards, a free greeting-card maker, and Bytpaper, a private browser-based PDF editor.",
+      "Bytellia is a software company based in Pakistan, founded by a small team: Abdul Rasheed Talal (Founder & CEO), Ali Raza, Muhammad Imran, Abdul Saboor, and Daniyal Mustafa. The team builds web, mobile, and AI products and provides software services to clients. Its live products are QuickCards, a free greeting-card maker, Bytpaper, a private browser-based PDF editor, and EventInvite, animated digital invitations.",
     address: {
       "@type": "PostalAddress",
       addressCountry: "PK",
@@ -85,7 +85,7 @@ const graph: Record<string, unknown>[] = [
         "@type": "Person",
         "@id": `${SITE_URL}/team/#abdul-rasheed-talal`,
         name: "Abdul Rasheed Talal",
-        jobTitle: "Co-founder & CEO",
+        jobTitle: "Founder & CEO",
         url: "https://abdulrasheedtalal.bytellia.com/",
         sameAs: ["https://abdulrasheedtalal.bytellia.com/"],
         worksFor: { "@id": `${SITE_URL}/#organization` },
@@ -109,6 +109,13 @@ const graph: Record<string, unknown>[] = [
         "@id": `${SITE_URL}/team/#abdul-saboor`,
         name: "Abdul Saboor",
         jobTitle: "Co-founder",
+        worksFor: { "@id": `${SITE_URL}/#organization` },
+      },
+      {
+        "@type": "Person",
+        "@id": `${SITE_URL}/team/#daniyal-mustafa`,
+        name: "Daniyal Mustafa",
+        jobTitle: "Co-founder · Frontend Designer",
         worksFor: { "@id": `${SITE_URL}/#organization` },
       },
     ],
@@ -154,7 +161,7 @@ if (ogType === "article") {
             "@type": "Person",
             "@id": `${SITE_URL}/team/#abdul-rasheed-talal`,
             name: author,
-            jobTitle: "Co-founder & CEO",
+            jobTitle: "Founder & CEO",
             url: "https://abdulrasheedtalal.bytellia.com/",
           }
         : { "@type": "Person", name: author ?? "Bytellia" },
