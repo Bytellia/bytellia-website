@@ -490,7 +490,7 @@ a.page-link:hover{border-color:var(--text)}
 .service-row-price{font-weight:650;white-space:nowrap}
 .service-row-price a{color:var(--signal-text);text-decoration:none}
 .service-row-price a:hover{text-decoration:underline;text-underline-offset:3px}
-.team-strip{display:grid;grid-template-columns:repeat(4,1fr);gap:20px}
+.team-strip{display:grid;grid-template-columns:repeat(5,1fr);gap:16px}
 .team-compact{background:var(--bg);border:1px solid var(--border);border-radius:16px;padding:26px}
 .team-compact p:last-child{color:var(--muted);margin:0;font-size:.96rem}
 .blog-rows{border-top:1px solid var(--border)}
@@ -573,3 +573,49 @@ a.page-link:hover{border-color:var(--text)}
   .hero-bg::after{background:linear-gradient(0deg,var(--bg) 2%,color-mix(in srgb,var(--bg) 35%,transparent) 55%,transparent 85%)}
   .hero-bg::before{background:radial-gradient(420px 300px at 20% 18%,color-mix(in srgb,var(--signal) 15%,transparent),transparent 68%)}
 }
+
+/* Real visuals (2027-01-02): actual product screenshots and each blog
+   post's own diagram. Sized boxes reserve space, so no layout shift. */
+.shot{margin:0 0 20px}
+.shot img{display:block;width:100%;height:auto;
+  border:1px solid var(--border);border-radius:12px;background:var(--surface-2)}
+.shot figcaption{font-family:"Geist Mono",ui-monospace,monospace;font-size:.78rem;color:var(--muted);margin-top:8px}
+.card .shot,.product-feature .shot{margin-bottom:18px}
+.blog-preview{display:block;margin:-6px 0 18px;border-radius:12px;overflow:hidden;border:1px solid var(--border);background:#FAFAF9}
+.blog-preview img{display:block;width:100%;height:auto;aspect-ratio:1200/640;object-fit:cover;object-position:top}
+.blog-preview:focus-visible{outline:3px solid var(--focus-ring);outline-offset:3px}
+.blog-row{grid-template-columns:150px 138px 1fr auto;align-items:center}
+.blog-row-thumb{display:block;border-radius:10px;overflow:hidden;border:1px solid var(--border);background:#FAFAF9}
+.blog-row-thumb img{display:block;width:100%;height:auto;aspect-ratio:1200/640;object-fit:cover;object-position:top}
+.service-row{grid-template-columns:52px 112px 1fr 1.35fr auto;align-items:center}
+.service-thumb{display:block;border-radius:10px;overflow:hidden;border:1px solid var(--border)}
+.service-thumb img{display:block;width:100%;height:auto;aspect-ratio:8/5;object-fit:cover;object-position:top}
+.visual-frame{margin:0 0 28px}
+.visual-frame svg{display:block;width:100%;height:auto}
+.vis-bg{fill:var(--surface-2)}
+.vis-node{fill:var(--surface);stroke:var(--border);stroke-width:2}
+.vis-node-signal{fill:var(--signal)}
+.vis-text{fill:var(--text);font-family:"Geist",Inter,sans-serif}
+.vis-muted{fill:var(--muted);font-family:"Geist",Inter,sans-serif}
+.vis-chip-text{fill:var(--on-signal);font-family:"Geist",Inter,sans-serif}
+.vis-arrow{fill:none;stroke:var(--muted);stroke-width:4;stroke-linecap:round;stroke-linejoin:round}
+@media (max-width:900px){
+  .service-row{grid-template-columns:40px 92px 1fr auto}
+  .service-row-desc{grid-column:3/5}
+  .blog-row{grid-template-columns:120px 1fr auto}
+  .blog-row time{display:none}
+}
+@media (max-width:680px){
+  .service-row{grid-template-columns:36px 1fr}
+  .service-thumb{display:none}
+  .service-row-desc,.service-row-price{grid-column:2}
+  .blog-row{grid-template-columns:96px 1fr;gap:14px;align-items:start}
+  .blog-row .card-link{display:none}
+  .visual-frame{overflow-x:auto}
+  .visual-frame svg{min-width:560px}
+}
+.shot-link{text-decoration:none;color:inherit}
+.shot-link .shot{margin:0}
+.shot-link:hover img{border-color:var(--signal)}
+
+.post-meta-bar{display:flex;flex-wrap:wrap;gap:8px 18px;align-items:center}
