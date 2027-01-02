@@ -1,5 +1,6 @@
 ---
 import BaseLayout from "../layouts/BaseLayout.astro";
+import Screenshot from "../components/Screenshot.astro";
 import { SITE_URL, CONTACT_EMAIL, contactHref } from "../data/site";
 
 const breadcrumbs = [
@@ -111,6 +112,7 @@ const schema = {
       <article class="card">
         <div>
           <span class="status">Live now</span>
+          <Screenshot src="/images/projects/quickcards.webp" alt="Screenshot of the QuickCards homepage" />
           <h3 style="margin-top:16px">QuickCards</h3>
           <p>A free greeting-card maker with 600+ templates across 34 occasions, ready to personalise, download, and share.</p>
         </div>
@@ -121,6 +123,7 @@ const schema = {
       <article class="card">
         <div>
           <span class="status">Live now</span>
+          <Screenshot src="/images/projects/bytpaper.webp" alt="Screenshot of the Bytpaper editor" />
           <h3 style="margin-top:16px">Bytpaper</h3>
           <p>Merge, split, sign, and protect PDFs entirely inside your browser so documents never leave your device.</p>
         </div>
@@ -131,6 +134,7 @@ const schema = {
       <article class="card">
         <div>
           <span class="status-wip">In development</span>
+          <Screenshot src="/images/projects/medicore.webp" alt="Screenshot of the MediCore sign-in screen" />
           <h3 style="margin-top:16px">MediCore</h3>
           <p>A hospital management system built specification-first, module by module, where we practise heavier engineering.</p>
         </div>
