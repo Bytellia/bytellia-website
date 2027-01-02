@@ -1,6 +1,6 @@
 ---
 import BaseLayout from "../layouts/BaseLayout.astro";
-import { SITE_URL, CONTACT_EMAIL, contactHref } from "../data/site";
+import { SITE_URL, CONTACT_EMAIL, contactHref, FOUNDER_PHONE_DISPLAY, FOUNDER_PHONE_LOCAL, FOUNDER_PHONE_TEL } from "../data/site";
 
 const breadcrumbs = [
   { name: "Home", href: "/" },
@@ -61,6 +61,7 @@ const schema = {
         </div>
         <div class="card-foot">
           <a class="card-link" href="https://abdulrasheedtalal.bytellia.com" rel="noopener" target="_blank">Portfolio: abdulrasheedtalal.bytellia.com</a>
+          <p style="margin:8px 0 0">Phone: <a class="card-link" href={FOUNDER_PHONE_TEL}>{FOUNDER_PHONE_DISPLAY}</a> ({FOUNDER_PHONE_LOCAL})</p>
         </div>
       </article>
 

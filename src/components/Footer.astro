@@ -1,5 +1,5 @@
 ---
-import { CONTACT_EMAIL, SOCIAL_LINKS } from "../data/site";
+import { CONTACT_EMAIL, SOCIAL_LINKS, FOUNDER_PHONE_DISPLAY, FOUNDER_PHONE_LOCAL, FOUNDER_PHONE_TEL } from "../data/site";
 ---
 <footer class="site">
   <div class="wrap">
@@ -15,14 +15,17 @@ import { CONTACT_EMAIL, SOCIAL_LINKS } from "../data/site";
         </a>
         <p class="muted" style="max-width:20rem;margin:12px 0 8px"><strong>Byte by byte, building big.</strong></p>
         <p class="muted" style="max-width:21rem;margin:0 0 12px">A small software company in Pakistan building web, mobile, and AI products, alongside client software.</p>
-        <p style="margin:0"><a class="card-link" href={`mailto:${CONTACT_EMAIL}`}>{CONTACT_EMAIL}</a></p>
+        <p style="margin:0 0 6px"><a class="card-link" href={`mailto:${CONTACT_EMAIL}`}>{CONTACT_EMAIL}</a></p>
+        <p style="margin:0"><a class="card-link" href={FOUNDER_PHONE_TEL}>{FOUNDER_PHONE_DISPLAY}</a> <span class="muted">({FOUNDER_PHONE_LOCAL})</span></p>
+        <p class="muted" style="margin:2px 0 0;font-size:.85em">Abdul Rasheed Talal, Founder &amp; CEO</p>
       </div>
       <nav aria-label="Products">
         <h3>Products</h3>
         <ul>
           <li><a href="https://quickcards.bytellia.com" rel="noopener" target="_blank">QuickCards</a></li>
           <li><a href="https://bytpaper.bytellia.com" rel="noopener" target="_blank">Bytpaper</a></li>
-          <li><a href="/products/#medicore">MediCore (in development)</a></li>
+          <li><a href="https://invitations.bytellia.com" rel="noopener" target="_blank">EventInvite</a></li>
+          <li><a href="/products/#medicore">MediCore (complete v1.0.0)</a></li>
           <li><a href="/products/">All products</a></li>
         </ul>
       </nav>
