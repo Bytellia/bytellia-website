@@ -2,6 +2,9 @@
 import { getCollection } from "astro:content";
 import BaseLayout from "../layouts/BaseLayout.astro";
 import FaqSection from "../components/FaqSection.astro";
+import Screenshot from "../components/Screenshot.astro";
+import ProcessVisual from "../components/ProcessVisual.astro";
+import { blogVisual } from "../data/blogVisual";
 import { homeFaqs } from "../data/faqs";
 import { SITE_URL, CONTACT_EMAIL, contactHref } from "../data/site";
 
@@ -165,6 +168,22 @@ const schema = {
   </div>
 </section>
 
+<section class="tight" aria-label="Live product screenshots">
+  <div class="wrap">
+    <div class="grid grid-3">
+      <a class="shot-link" href="https://quickcards.bytellia.com" rel="noopener" target="_blank">
+        <Screenshot src="/images/projects/quickcards.webp" alt="Screenshot of QuickCards, free greeting cards ready to personalise" caption="QuickCards, live" width={960} height={510} eager />
+      </a>
+      <a class="shot-link" href="https://bytpaper.bytellia.com" rel="noopener" target="_blank">
+        <Screenshot src="/images/projects/bytpaper.webp" alt="Screenshot of the Bytpaper editor, PDF tools on your device" caption="Bytpaper editor, live" eager />
+      </a>
+      <a class="shot-link" href="https://invitations.bytellia.com" rel="noopener" target="_blank">
+        <Screenshot src="/images/projects/eventinvite.webp" alt="Screenshot of EventInvite animated invitation designs" caption="EventInvite, live" eager />
+      </a>
+    </div>
+  </div>
+</section>
+
 <section class="alt anchor" id="products">
   <div class="wrap">
     <div class="section-head-row">
@@ -191,6 +210,7 @@ const schema = {
         </p>
       </div>
       <div class="product-feature-side">
+        <Screenshot src="/images/projects/quickcards.webp" alt="Screenshot of the QuickCards homepage showing New Year greeting card designs ready to personalise" caption="QuickCards, live at quickcards.bytellia.com" width={960} height={510} />
         <div class="stat-pair">
           <div class="stat-box">
             <p class="stat-val">600+</p>
@@ -211,6 +231,7 @@ const schema = {
 
     <div class="grid grid-2">
       <article class="card" id="bytpaper">
+        <Screenshot src="/images/projects/bytpaper.webp" alt="Screenshot of the Bytpaper editor merging PDFs on the device without uploading files" caption="Bytpaper editor, live at bytpaper.bytellia.com" />
         <div>
           <span class="status">Live now</span>
           <h3 style="margin-top:16px">Bytpaper</h3>
@@ -227,6 +248,7 @@ const schema = {
       </article>
 
       <article class="card" id="eventinvite">
+        <Screenshot src="/images/projects/eventinvite.webp" alt="Screenshot of EventInvite showing animated wedding invitation designs on phones" caption="EventInvite, live at invitations.bytellia.com" />
         <div>
           <span class="status">Live now</span>
           <h3 style="margin-top:16px">EventInvite</h3>
@@ -243,6 +265,7 @@ const schema = {
       </article>
 
       <article class="card" id="medicore" style="grid-column:1/-1">
+        <Screenshot src="/images/projects/medicore.webp" alt="Screenshot of the MediCore hospital management system staff sign-in screen" caption="MediCore sign-in, final-year project" width={960} height={734} />
         <div>
           <span class="status-wip">In development</span>
           <h3 style="margin-top:16px">MediCore</h3>
@@ -275,36 +298,42 @@ const schema = {
     <div class="service-ledger">
       <div class="service-row">
         <span class="service-row-num">01</span>
+        <span class="service-thumb"><img src="/images/projects/bytellia.webp" alt="Screenshot of the Bytellia landing page" width="960" height="600" loading="lazy" decoding="async" /></span>
         <h3 class="service-row-title">Websites &amp; landing pages</h3>
         <p class="service-row-desc">Fast, accessible marketing pages and multi-page business sites tuned for search, real phone screens, and clean handoff.</p>
         <span class="service-row-price"><a href="/services/#websites">From $299</a></span>
       </div>
       <div class="service-row">
         <span class="service-row-num">02</span>
+        <span class="service-thumb"><img src="/images/projects/devxflow.webp" alt="Screenshot of DevXFlow, a web application for software teams" width="960" height="600" loading="lazy" decoding="async" /></span>
         <h3 class="service-row-title">Web applications &amp; MVPs</h3>
         <p class="service-row-desc">Focused software with React, TypeScript, Node.js, Express, and SQL databases, scoped on paper and delivered in verifiable milestones.</p>
         <span class="service-row-price"><a href="/services/#apps">From $2,499</a></span>
       </div>
       <div class="service-row">
         <span class="service-row-num">03</span>
+        <span class="service-thumb"><img src="/images/projects/eventinvite-mobile.webp" alt="Screenshot of EventInvite on a phone" width="960" height="600" loading="lazy" decoding="async" /></span>
         <h3 class="service-row-title">Mobile apps</h3>
         <p class="service-row-desc">Android and iOS apps designed phone-first around one clear job, sharing the backend and visual language of your web product.</p>
         <span class="service-row-price"><a href="/services/#apps">From $2,999</a></span>
       </div>
       <div class="service-row">
         <span class="service-row-num">04</span>
+        <span class="service-thumb"><img src="/images/projects/quickcards.webp" alt="Screenshot of the QuickCards interface" width="960" height="600" loading="lazy" decoding="async" /></span>
         <h3 class="service-row-title">UI/UX design &amp; branding</h3>
         <p class="service-row-desc">Clear hierarchy, WCAG-checked contrast, design tokens, and compact brand identities a small team can keep consistent.</p>
         <span class="service-row-price"><a href="/services/#design">From $399</a></span>
       </div>
       <div class="service-row">
         <span class="service-row-num">05</span>
+        <span class="service-thumb"><img src="/images/projects/devcredentials.webp" alt="Screenshot of Dev Credentials, a security tool with AI-era product design" width="960" height="600" loading="lazy" decoding="async" /></span>
         <h3 class="service-row-title">Practical AI features</h3>
         <p class="service-row-desc">Search, summarisation, drafting, and classification integrated with explicit limits, fallback behaviour, and clear cost notes.</p>
         <span class="service-row-price"><a href="/services/#addons">From $999</a></span>
       </div>
       <div class="service-row">
         <span class="service-row-num">06</span>
+        <span class="service-thumb"><img src="/images/projects/bytpaper.webp" alt="Screenshot of the Bytpaper editor kept running in production" width="960" height="600" loading="lazy" decoding="async" /></span>
         <h3 class="service-row-title">Care, cloud &amp; maintenance</h3>
         <p class="service-row-desc">Dependency updates, uptime checks, small content edits, and next-business-day support from the engineers who built your site.</p>
         <span class="service-row-price"><a href="/services/#addons">From $149/mo</a></span>
@@ -320,6 +349,7 @@ const schema = {
       <h2>Small team, short loop</h2>
       <p>With a small team there is nowhere for a project to get lost. The person who scopes your work builds it, tests it, and answers your email.</p>
     </div>
+    <ProcessVisual />
     <div class="steps">
       <div class="step">
         <span class="n">01 / UNDERSTAND</span>
@@ -422,6 +452,9 @@ const schema = {
       <div class="blog-rows">
         {latestPosts.map((post) => (
           <article class="blog-row">
+            <a class="blog-row-thumb" href={`/blog/${post.id}/`} aria-label={`Read: ${post.data.title}`}>
+              <img src={blogVisual(post)} alt={`Diagram preview from the post: ${post.data.title}`} width="1200" height="640" loading="lazy" decoding="async" />
+            </a>
             <time class="meta" datetime={post.data.pubDate.toISOString()}>
               {fmtShort(post.data.pubDate).toUpperCase()}
             </time>
