@@ -38,14 +38,14 @@ export const clientFaqs: Faq[] = [
   },
   {
     q: "Who actually does the work?",
-    a: "The small team named on our team page: Abdul Rasheed Talal, Ali Raza, Muhammad Imran, and Abdul Saboor. No subcontractors and no hand-off to people you have never spoken to.",
+    a: "The small team named on our team page: Abdul Rasheed Talal, Ali Raza, Muhammad Imran, Abdul Saboor, and Daniyal Mustafa. No subcontractors and no hand-off to people you have never spoken to.",
   },
 ];
 
 export const homeFaqs: Faq[] = [
   {
     q: "What is Bytellia?",
-    a: "Bytellia is a software company based in Pakistan, founded by a small team. We build web, mobile, and AI products (QuickCards and Bytpaper are live today) and provide software services to clients.",
+    a: "Bytellia is a software company based in Pakistan, founded by a small team. We build web, mobile, and AI products (QuickCards, Bytpaper, and EventInvite are live today) and provide software services to clients.",
   },
   {
     q: "What do your services cost?",
@@ -61,7 +61,7 @@ export const homeFaqs: Faq[] = [
   },
   {
     q: "Can I buy MediCore for my hospital?",
-    a: "Not yet. MediCore is a hospital management system currently in development as a final-year project. It is not a commercial product today; if you run a clinic or hospital and want to follow its progress, write to us at hello@bytellia.com.",
+    a: "Not today. MediCore is a hospital management system, complete at v1.0.0 as a final-year project. It is not sold commercially today; if you run a clinic or hospital and want to talk about it, write to us at hello@bytellia.com.",
   },
   {
     q: "How do I start a project with you?",
