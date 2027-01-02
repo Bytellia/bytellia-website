@@ -2,6 +2,7 @@
 import { getCollection, render } from "astro:content";
 import BaseLayout from "../../layouts/BaseLayout.astro";
 import { contactHref } from "../../data/site";
+import { blogVisual } from "../../data/blogVisual";
 
 export async function getStaticPaths() {
   const posts = (await getCollection("blog", ({ data }) => !data.draft)).sort(
@@ -141,6 +142,9 @@ const breadcrumbs = [
       <div class="grid grid-2">
         {related.map((item) => (
           <article class="card blog-card">
+            <a class="blog-preview" href={`/blog/${item.id}/`} aria-label={`Read: ${item.data.title}`}>
+              <img src={blogVisual(item)} alt={`Diagram preview from the post: ${item.data.title}`} width="1200" height="640" loading="lazy" decoding="async" />
+            </a>
             <div>
               <time class="meta" datetime={item.data.pubDate.toISOString()}>
                 {fmt(item.data.pubDate).toUpperCase()}

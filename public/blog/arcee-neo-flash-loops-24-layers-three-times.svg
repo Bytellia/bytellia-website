@@ -1,0 +1,37 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="640" viewBox="0 0 1200 640" role="img" aria-label="Arcee Neo-Flash-Base architecture: first 12 layers once, middle 24 layers three times with shared weights and a learned per-token gate, final 12 layers once, giving 96 effective layers from 48 stored layers. 426 billion total parameters, 13.19 billion weight activations per token with looping.">
+<rect width="1200" height="640" fill="#FAFAF9"/>
+<text x="60" y="64" font-family="Geist, Inter, sans-serif" font-size="33" font-weight="600" fill="#0A0A0A">48 stored layers. 96 layers of depth.</text>
+<text x="60" y="100" font-family="Geist, Inter, sans-serif" font-size="19" fill="#525252">Arcee Neo-Flash-Base, model card checked 2 Jan 2027. 426B total parameters, sparse MoE.</text>
+<g font-family="Geist, Inter, sans-serif">
+<rect x="60" y="150" width="220" height="280" rx="12" fill="#FFFFFF" stroke="#0A0A0A" stroke-width="2"/>
+<text x="84" y="196" font-size="21" font-weight="600" fill="#0A0A0A">First 12 layers</text>
+<text x="84" y="240" font-size="18" fill="#0A0A0A">Run once.</text>
+<text x="84" y="290" font-size="17" fill="#525252">2 dense layers,</text>
+<text x="84" y="316" font-size="17" fill="#525252">then MoE layers.</text>
+<text x="84" y="368" font-size="17" fill="#525252">Hidden size 2,304.</text>
+
+<text x="296" y="300" font-size="28" fill="#0A0A0A">→</text>
+
+<rect x="340" y="150" width="340" height="280" rx="12" fill="#A3E635" stroke="#0A0A0A" stroke-width="2"/>
+<text x="368" y="196" font-size="21" font-weight="600" fill="#0A0A0A">Middle 24 layers × 3 passes</text>
+<text x="368" y="240" font-size="18" fill="#0A0A0A">Same weights every pass.</text>
+<text x="368" y="282" font-size="17" fill="#0A0A0A">A learned gate blends each</text>
+<text x="368" y="308" font-size="17" fill="#0A0A0A">pass input and output,</text>
+<text x="368" y="334" font-size="17" fill="#0A0A0A">separately for each token.</text>
+<text x="368" y="386" font-size="17" font-weight="600" fill="#0A0A0A">Depth is bought with compute,</text>
+<text x="368" y="412" font-size="17" font-weight="600" fill="#0A0A0A">not with stored parameters.</text>
+
+<text x="696" y="300" font-size="28" fill="#0A0A0A">→</text>
+
+<rect x="740" y="150" width="220" height="280" rx="12" fill="#FFFFFF" stroke="#0A0A0A" stroke-width="2"/>
+<text x="764" y="196" font-size="21" font-weight="600" fill="#0A0A0A">Final 12 layers</text>
+<text x="764" y="240" font-size="18" fill="#0A0A0A">Run once.</text>
+<text x="764" y="290" font-size="17" fill="#525252">12 + 24×3 + 12</text>
+<text x="764" y="316" font-size="17" fill="#525252">= 96 effective layers</text>
+
+<rect x="60" y="470" width="1080" height="110" rx="12" fill="#0A0A0A"/>
+<text x="84" y="512" font-size="18" fill="#FAFAF9">Per token: 7.04B parameters in one pass · 13.19B weight activations counting the loop</text>
+<text x="84" y="548" font-size="18" fill="#A3E635">Each MoE layer: 576 routed experts, 4 active, plus 1 shared · Context 524,288 tokens</text>
+</g>
+<text x="60" y="620" font-family="Geist, Inter, sans-serif" font-size="15" fill="#525252">Source: arcee-ai/Neo-Flash-Base model card on Hugging Face, checked 2 January 2027.</text>
+</svg>

@@ -1,0 +1,21 @@
+---
+---
+<figure class="visual-frame visual-wide">
+  <svg viewBox="0 0 1120 240" role="img" aria-label="How Bytellia works: understand the problem, specify the scope in writing, build in small slices, then verify before launch." focusable="false">
+    <rect class="vis-bg" width="1120" height="240" rx="16" />
+    {[
+      ["01", "Understand", "Problem before stack", 45],
+      ["02", "Specify", "Scope in writing", 320],
+      ["03", "Build", "Small testable slices", 595],
+      ["04", "Verify", "Check, then launch", 870],
+    ].map(([num, name, desc, x], i) => (
+      <g>
+        <rect class={i === 3 ? "vis-node-signal" : "vis-node"} x={x} y="45" width="205" height="150" rx="16" />
+        <text class={i === 3 ? "vis-chip-text" : "vis-muted"} x={Number(x) + 24} y="88" font-size="19" font-weight="700">{num}</text>
+        <text class={i === 3 ? "vis-chip-text" : "vis-text"} x={Number(x) + 24} y="128" font-size="29" font-weight="700">{name}</text>
+        <text class={i === 3 ? "vis-chip-text" : "vis-muted"} x={Number(x) + 24} y="162" font-size="19">{desc}</text>
+        {i < 3 && <path class="vis-arrow" d={`M${Number(x) + 212} 120 H${Number(x) + 262} M${Number(x) + 242} 102 L${Number(x) + 264} 120 L${Number(x) + 242} 138`} />}
+      </g>
+    ))}
+  </svg>
+</figure>
