@@ -18,7 +18,7 @@ const schema = {
 ---
 <BaseLayout
   title="About Bytellia: Small Software Studio in Pakistan"
-  description="Bytellia is a software company in Pakistan built by a small team building QuickCards, Bytpaper, and focused client software."
+  description="Bytellia is a software company in Pakistan built by a small team building QuickCards, Bytpaper, EventInvite, and focused client software."
   ogImage="/og/about.png"
   ogImageAlt="About Bytellia: a small software team in Pakistan."
   breadcrumbs={breadcrumbs}
@@ -48,7 +48,7 @@ const schema = {
     <div class="prose">
       <p class="eyebrow">Company bio</p>
       <h2 style="margin-top:0">Bytellia, in one paragraph</h2>
-      <p>Bytellia is a software company based in Pakistan, founded by a small team: <a href="/team/#abdul-rasheed-talal">Abdul Rasheed Talal</a> (Co-founder &amp; CEO), <a href="/team/#ali-raza">Ali Raza</a>, <a href="/team/#muhammad-imran">Muhammad Imran</a>, and <a href="/team/#abdul-saboor">Abdul Saboor</a>. The team builds web, mobile, and AI products and provides software services to clients, from websites and web applications to UI/UX, cloud setup, and practical AI features. Its live products are <a href="https://quickcards.bytellia.com" rel="noopener" target="_blank">QuickCards</a>, a free greeting-card maker with 600+ templates, and <a href="https://bytpaper.bytellia.com" rel="noopener" target="_blank">Bytpaper</a>, a private browser-based PDF editor. Abdul's individual work and background are on his <a href="https://abdulrasheedtalal.bytellia.com" rel="noopener" target="_blank">portfolio</a>.</p>
+      <p>Bytellia is a software company based in Pakistan, founded by a small team: <a href="/team/#abdul-rasheed-talal">Abdul Rasheed Talal</a> (Co-founder &amp; CEO), <a href="/team/#ali-raza">Ali Raza</a>, <a href="/team/#muhammad-imran">Muhammad Imran</a>, <a href="/team/#abdul-saboor">Abdul Saboor</a>, and <a href="/team/#daniyal-mustafa">Daniyal Mustafa</a> (Co-founder · Frontend Designer). The team builds web, mobile, and AI products and provides software services to clients, from websites and web applications to UI/UX, cloud setup, and practical AI features. Its live products are <a href="https://quickcards.bytellia.com" rel="noopener" target="_blank">QuickCards</a>, a free greeting-card maker with 600+ templates, <a href="https://bytpaper.bytellia.com" rel="noopener" target="_blank">Bytpaper</a>, a private browser-based PDF editor, and <a href="https://invitations.bytellia.com" rel="noopener" target="_blank">EventInvite</a>, animated digital invitations shared through one link. MediCore, its hospital management system, is complete at v1.0.0 as a final-year project and is not sold commercially today. Abdul's individual work and background are on his <a href="https://abdulrasheedtalal.bytellia.com" rel="noopener" target="_blank">portfolio</a>.</p>
     </div>
   </div>
 </section>
@@ -64,7 +64,7 @@ const schema = {
       <p>Being small also shapes what we accept. We take on work a small team can finish properly: websites, web applications, focused mobile products, UI/UX, cloud setup, practical AI features, and compact branding. When a project needs a larger agency, we say so early. That honesty protects your budget and our reputation at the same time.</p>
 
       <h2>How we work</h2>
-      <p>Our process is deliberately straightforward. We understand the problem first, write the scope down before writing code, build in small verifiable slices, and check links, forms, mobile layouts, and edge cases before calling anything launched. MediCore is built specification-first in modules; QuickCards is maintained category by category; client work gets the same treatment at the scale that fits.</p>
+      <p>Our process is deliberately straightforward. We understand the problem first, write the scope down before writing code, build in small verifiable slices, and check links, forms, mobile layouts, and edge cases before calling anything launched. MediCore was built specification-first in modules through to a complete v1.0.0; QuickCards is maintained category by category; client work gets the same treatment at the scale that fits.</p>
 
       <h2>Where we are</h2>
       <p>We build from Pakistan and work online with clients wherever they are. The web does not care which city a well-built tool ships from, and neither do the people using QuickCards or Bytpaper. What matters is careful engineering, clear communication, and software that stays reliable after launch day.</p>
@@ -82,7 +82,7 @@ const schema = {
       <div class="step">
         <span class="n">01 / TRUTH</span>
         <h3>Say what is true</h3>
-        <p>Live or in development, every product and project status is labelled as it actually is. No invented clients, fake testimonials, or padded numbers.</p>
+        <p>Live, complete, or in development, every product and project status is labelled as it actually is. No invented clients, fake testimonials, or padded numbers.</p>
       </div>
       <div class="step">
         <span class="n">02 / FINISH</span>
@@ -108,7 +108,7 @@ const schema = {
       </div>
       <a class="card-link" href="/products/">Full product details</a>
     </div>
-    <div class="grid grid-3">
+    <div class="grid grid-2">
       <article class="card">
         <div>
           <span class="status">Live now</span>
@@ -133,10 +133,21 @@ const schema = {
       </article>
       <article class="card">
         <div>
-          <span class="status-wip">In development</span>
+          <span class="status">Live now</span>
+          <Screenshot src="/images/projects/eventinvite.webp" alt="Screenshot of EventInvite animated invitation designs" />
+          <h3 style="margin-top:16px">EventInvite</h3>
+          <p>Animated and 3D digital invitations for weddings, birthdays, and other celebrations, personalised and shared through one link, from $25.</p>
+        </div>
+        <div class="card-foot">
+          <a class="card-link" href="https://invitations.bytellia.com" rel="noopener" target="_blank">invitations.bytellia.com</a>
+        </div>
+      </article>
+      <article class="card">
+        <div>
+          <span class="status-wip">Complete v1.0.0 · final-year project</span>
           <Screenshot src="/images/projects/medicore.webp" alt="Screenshot of the MediCore sign-in screen" />
           <h3 style="margin-top:16px">MediCore</h3>
-          <p>A hospital management system built specification-first, module by module, where we practise heavier engineering.</p>
+          <p>A hospital management system built specification-first, module by module, complete at v1.0.0. Not sold commercially today.</p>
         </div>
         <div class="card-foot">
           <a class="card-link" href="/products/#medicore">Read about MediCore</a>
@@ -152,14 +163,14 @@ const schema = {
       <div>
         <p class="eyebrow">The team</p>
         <h2>A small team, named</h2>
-        <p class="muted">Abdul Rasheed Talal, Ali Raza, Muhammad Imran, and Abdul Saboor. No stock photos and no invented headcount: this is the whole company and the exact team you work with.</p>
+        <p class="muted">Abdul Rasheed Talal, Ali Raza, Muhammad Imran, Abdul Saboor, and Daniyal Mustafa. No stock photos and no invented headcount: this is the whole company and the exact team you work with.</p>
         <p><a class="card-link" href="/team/">Meet the team</a></p>
       </div>
       <div class="card">
         <h3>What that means for you</h3>
         <ul class="ticks">
           <li><strong>Direct access.</strong> You talk to the builders, not a sales layer.</li>
-          <li><strong>Fast decisions.</strong> Four people can align in a day, not a quarter.</li>
+          <li><strong>Fast decisions.</strong> A small team can align in a day, not a quarter.</li>
           <li><strong>Names on the result.</strong> Our reputation rides on every release.</li>
         </ul>
       </div>
