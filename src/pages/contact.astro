@@ -7,6 +7,9 @@ import {
   SITE_URL,
   CONTACT_EMAIL,
   WHATSAPP_URL,
+  FOUNDER_PHONE_DISPLAY,
+  FOUNDER_PHONE_LOCAL,
+  FOUNDER_PHONE_TEL,
   BOOK_CALL_MAILTO,
   SOCIAL_LINKS,
 } from "../data/site";
@@ -26,7 +29,7 @@ const schema = {
 ---
 <BaseLayout
   title="Contact Bytellia: Free 45-Min Call or Project Enquiry"
-  description="Contact Bytellia in Pakistan. Send a project enquiry, book a free 45-minute video consultation, message on WhatsApp, or email hello@bytellia.com."
+  description="Contact Bytellia in Pakistan. Call Abdul Rasheed Talal, Founder & CEO, on +92 336 1115907 (03361115907), book a free 45-minute video consultation, or email hello@bytellia.com."
   ogImage="/og/contact.png"
   ogImageAlt="Contact Bytellia: talk to the people who build it. Free 45-minute video consultation."
   breadcrumbs={breadcrumbs}
@@ -43,7 +46,7 @@ const schema = {
     <nav class="jump-nav" aria-label="On this page">
       <a href="#enquiry">Project form</a>
       <a href="#consultation">Free 45-min call</a>
-      <a href="#direct">Email &amp; WhatsApp</a>
+      <a href="#direct">Phone, email &amp; WhatsApp</a>
       <a href="#faq">FAQ</a>
     </nav>
   </div>
@@ -179,11 +182,14 @@ const schema = {
         </article>
 
         <article class="card anchor" id="direct">
-          <p class="eyebrow">Email or WhatsApp</p>
+          <p class="eyebrow">Phone, email or WhatsApp</p>
+          <p style="margin-bottom:4px"><a class="big-mail" href={FOUNDER_PHONE_TEL}>{FOUNDER_PHONE_DISPLAY}</a></p>
+          <p class="meta" style="margin-bottom:12px">Abdul Rasheed Talal, Founder &amp; CEO · {FOUNDER_PHONE_LOCAL} within Pakistan</p>
           <p style="margin-bottom:8px"><a class="big-mail" href={`mailto:${CONTACT_EMAIL}`}>{CONTACT_EMAIL}</a></p>
           <p>We are a small team, so replies are personal rather than automated. Every genuine message gets an answer within one business day.</p>
           <div style="margin-top:18px;display:flex;gap:12px;flex-wrap:wrap">
-            <a class="btn" href={`mailto:${CONTACT_EMAIL}?subject=Project%20enquiry%20for%20Bytellia`}>Write an email</a>
+            <a class="btn" href={FOUNDER_PHONE_TEL}>Call {FOUNDER_PHONE_DISPLAY}</a>
+            <a class="btn ghost" href={`mailto:${CONTACT_EMAIL}?subject=Project%20enquiry%20for%20Bytellia`}>Write an email</a>
             <a class="btn ghost" href={WHATSAPP_URL} rel="noopener" target="_blank">Message on WhatsApp</a>
           </div>
         </article>
