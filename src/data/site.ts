@@ -8,6 +8,7 @@ export const BOOK_CALL_MAILTO =
   "mailto:hello@bytellia.com?subject=Book%20a%20free%2045-minute%20video%20consultation&body=Hi%20Bytellia%20team%2C%0A%0AI%20would%20like%20to%20book%20a%20free%2045-minute%20video%20consultation.%0A%0AName%3A%0ABusiness%20%2F%20company%3A%0AWhat%20I%20need%20help%20with%3A%0APreferred%20times%20(please%20give%202-3%20options)%3A%0AMy%20timezone%3A%0A%0AThanks";
 
 export const SOCIAL_LINKS = [
+  { name: "LinkedIn", handle: "bytellia", href: "https://www.linkedin.com/company/bytellia/" },
   { name: "Instagram", handle: "@bytelliahq", href: "https://www.instagram.com/bytelliahq" },
   { name: "Threads", handle: "@bytelliahq", href: "https://www.threads.net/@bytelliahq" },
   { name: "X", handle: "@bytelliahq", href: "https://x.com/bytelliahq" },
