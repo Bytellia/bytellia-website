@@ -1,6 +1,6 @@
 ---
 import BaseLayout from "../layouts/BaseLayout.astro";
-import { SITE_URL, CONTACT_EMAIL, contactHref } from "../data/site";
+import { SITE_URL, CONTACT_EMAIL, contactHref, FOUNDER_PHONE_DISPLAY, FOUNDER_PHONE_LOCAL, FOUNDER_PHONE_TEL } from "../data/site";
 
 const breadcrumbs = [
   { name: "Home", href: "/" },
@@ -50,7 +50,7 @@ const schema = {
         <div>
           <div class="avatar lime" aria-hidden="true">AR</div>
           <h3>Abdul Rasheed Talal</h3>
-          <p class="role">Co-founder &amp; CEO</p>
+          <p class="role">Founder &amp; CEO</p>
           <p>Leads product and engineering. Builds across the stack with React, Node.js, Python, and TypeScript, and owns the specification-first process behind MediCore. Usually the first person to reply to your email.</p>
           <div class="pill-row">
             <span class="pill">React</span>
@@ -61,6 +61,7 @@ const schema = {
         </div>
         <div class="card-foot">
           <a class="card-link" href="https://abdulrasheedtalal.bytellia.com" rel="noopener" target="_blank">Portfolio: abdulrasheedtalal.bytellia.com</a>
+          <p style="margin:8px 0 0">Phone: <a class="card-link" href={FOUNDER_PHONE_TEL}>{FOUNDER_PHONE_DISPLAY}</a> ({FOUNDER_PHONE_LOCAL})</p>
         </div>
       </article>
 
